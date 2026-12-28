@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="272" viewBox="0 0 880 272" role="img" aria-label="Digest-Based Blob Reuse and Reference-Aware Deletion">
+  <title>Digest-Based Blob Reuse and Reference-Aware Deletion</title>
+  <defs>
+    <linearGradient id="g-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4effd"/>
+      <stop offset="55%" stop-color="#bdd4f2"/>
+      <stop offset="100%" stop-color="#87ade0"/>
+    </linearGradient>
+    <linearGradient id="g-teal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2f2e1"/>
+      <stop offset="55%" stop-color="#b9ddb8"/>
+      <stop offset="100%" stop-color="#88c286"/>
+    </linearGradient>
+    <linearGradient id="g-gray" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7f8fa"/>
+      <stop offset="55%" stop-color="#e3e7ed"/>
+      <stop offset="100%" stop-color="#c5cdd8"/>
+    </linearGradient>
+    <filter id="box-shadow" x="-6%" y="-6%" width="114%" height="118%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="1.6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 L 2.5 5 Z" fill="#1a1a1a"/>
+    </marker>
+    <marker id="arr-muted-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 L 2.5 5 Z" fill="#b85450"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .zone { font-size: 13px; font-weight: 700; fill: #1e293b; }
+    .name { font-size: 13.5px; font-weight: 600; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #263241; }
+    .lbl { font-size: 11.5px; font-weight: 500; fill: #1a1a1a; }
+    .lbl-red { font-size: 11.5px; font-weight: 700; fill: #b85450; }
+    .tbl { font-size: 11px; font-weight: 600; fill: #0f172a; }
+  </style>
+  <rect width="880" height="272" fill="#ffffff"/>
+  <rect x="16" y="16" width="206" height="240" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.35" stroke-dasharray="5 4"/>
+  <text x="28" y="36" text-anchor="start" class="zone">OCI Images</text>
+  <rect x="282" y="16" width="344" height="240" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.35" stroke-dasharray="5 4"/>
+  <text x="294" y="36" text-anchor="start" class="zone">Peer Local Storage (Task ID = Digest)</text>
+  <rect x="682" y="16" width="182" height="240" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.35" stroke-dasharray="5 4"/>
+  <text x="694" y="36" text-anchor="start" class="zone">After Deleting Image A</text>
+  <text x="119" y="54" text-anchor="middle" class="lbl-red">DeleteImage / dfctl task rm</text>
+  <rect x="34" y="62" width="170" height="52" fill="#ffffff" stroke="#b85450" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="119" y="85" text-anchor="middle" class="name">Image A</text>
+  <text x="119" y="101" text-anchor="middle" class="sub">nginx:1.25 (linux/amd64)</text>
+  <rect x="34" y="174" width="170" height="52" fill="url(#g-blue)" stroke="#2b4a78" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="35.5" y1="175.5" x2="202.5" y2="175.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="35.5" y1="224.5" x2="202.5" y2="224.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="119" y="197" text-anchor="middle" class="name">Image B</text>
+  <text x="119" y="213" text-anchor="middle" class="sub">nginx:1.26 (linux/amd64)</text>
+  <rect x="304" y="52" width="300" height="48" fill="#ffffff" stroke="#b85450" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="454" y="73" text-anchor="middle" class="name">Blob 1 (sha256:aaa...)</text>
+  <text x="454" y="89" text-anchor="middle" class="sub">Referenced only by Image A</text>
+  <rect x="304" y="118" width="300" height="48" fill="url(#g-teal)" stroke="#2f6138" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="305.5" y1="119.5" x2="602.5" y2="119.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="305.5" y1="164.5" x2="602.5" y2="164.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="454" y="139" text-anchor="middle" class="name">Blob 2 (sha256:bbb...)</text>
+  <text x="454" y="155" text-anchor="middle" class="sub">Reused by Image A and Image B</text>
+  <rect x="304" y="184" width="300" height="48" fill="url(#g-blue)" stroke="#2b4a78" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="305.5" y1="185.5" x2="602.5" y2="185.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="305.5" y1="230.5" x2="602.5" y2="230.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="454" y="205" text-anchor="middle" class="name">Blob 3 (sha256:ccc...)</text>
+  <text x="454" y="221" text-anchor="middle" class="sub">Referenced only by Image B</text>
+  <rect x="704" y="54" width="138" height="44" fill="#ffffff" stroke="#b85450" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="773" y="73" text-anchor="middle" class="name">Deleted</text>
+  <text x="773" y="89" text-anchor="middle" class="sub">No reference</text>
+  <rect x="704" y="120" width="138" height="44" fill="url(#g-teal)" stroke="#2f6138" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="705.5" y1="121.5" x2="840.5" y2="121.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="705.5" y1="162.5" x2="840.5" y2="162.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="773" y="139" text-anchor="middle" class="name">Retained</text>
+  <text x="773" y="155" text-anchor="middle" class="sub">Shared with B</text>
+  <rect x="704" y="186" width="138" height="44" fill="url(#g-blue)" stroke="#2b4a78" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="705.5" y1="187.5" x2="840.5" y2="187.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="705.5" y1="228.5" x2="840.5" y2="228.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="773" y="205" text-anchor="middle" class="name">Retained</text>
+  <text x="773" y="221" text-anchor="middle" class="sub">Used by B</text>
+  <path d="M 204 76 L 304 76" fill="none" stroke="#b85450" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arr-muted-red)"/>
+  <path d="M 204 102 L 244 102 L 244 134 L 304 134" fill="none" stroke="#b85450" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arr-muted-red)"/>
+  <path d="M 204 188 L 258 188 L 258 150 L 304 150" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+  <path d="M 204 210 L 304 210" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+  <path d="M 604 76 L 704 76" fill="none" stroke="#b85450" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arr-muted-red)"/>
+  <path d="M 604 142 L 704 142" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+  <path d="M 604 208 L 704 208" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+</svg>

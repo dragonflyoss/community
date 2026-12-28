@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="174" viewBox="0 0 860 174" role="img" aria-label="Write queue and cgroup page cache">
+  <title>Write queue and cgroup page cache</title>
+  <defs>
+    <linearGradient id="g-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4effd"/>
+      <stop offset="55%" stop-color="#bdd4f2"/>
+      <stop offset="100%" stop-color="#87ade0"/>
+    </linearGradient>
+    <linearGradient id="g-teal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2f2e1"/>
+      <stop offset="55%" stop-color="#b9ddb8"/>
+      <stop offset="100%" stop-color="#88c286"/>
+    </linearGradient>
+    <linearGradient id="g-gray" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7f8fa"/>
+      <stop offset="55%" stop-color="#e3e7ed"/>
+      <stop offset="100%" stop-color="#c5cdd8"/>
+    </linearGradient>
+    <filter id="box-shadow" x="-6%" y="-6%" width="114%" height="118%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="1.6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 L 2.5 5 Z" fill="#1a1a1a"/>
+    </marker>
+    <marker id="arr-muted-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 L 2.5 5 Z" fill="#b85450"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .zone { font-size: 13px; font-weight: 700; fill: #1e293b; }
+    .name { font-size: 13.5px; font-weight: 600; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #263241; }
+    .lbl { font-size: 11.5px; font-weight: 500; fill: #1a1a1a; }
+    .lbl-red { font-size: 11.5px; font-weight: 700; fill: #b85450; }
+    .tbl { font-size: 11px; font-weight: 600; fill: #0f172a; }
+  </style>
+  <rect width="860" height="174" fill="#ffffff"/>
+  <rect x="22" y="22" width="148" height="48" fill="url(#g-blue)" stroke="#2b4a78" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="23.5" y1="23.5" x2="168.5" y2="23.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="23.5" y1="68.5" x2="168.5" y2="68.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="96" y="43" text-anchor="middle" class="name">Foreground</text>
+  <text x="96" y="59" text-anchor="middle" class="sub">High priority</text>
+  <rect x="22" y="102" width="148" height="48" fill="#ffffff" stroke="#526071" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="96" y="123" text-anchor="middle" class="name">Prefetch</text>
+  <text x="96" y="139" text-anchor="middle" class="sub">Low priority</text>
+  <rect x="242" y="58" width="162" height="56" fill="url(#g-blue)" stroke="#2b4a78" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="243.5" y1="59.5" x2="402.5" y2="59.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="243.5" y1="112.5" x2="402.5" y2="112.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="323" y="90.5" text-anchor="middle" class="name">Write Queue</text>
+  <rect x="486" y="58" width="164" height="56" fill="url(#g-teal)" stroke="#2f6138" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="487.5" y1="59.5" x2="648.5" y2="59.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="487.5" y1="112.5" x2="648.5" y2="112.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="568" y="83" text-anchor="middle" class="name">Disk &amp; Page Cache</text>
+  <text x="568" y="99" text-anchor="middle" class="sub">2 MiB aligned</text>
+  <rect x="716" y="58" width="122" height="56" fill="url(#g-gray)" stroke="#526071" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="777" y="83" text-anchor="middle" class="name">PageCache GC</text>
+  <text x="777" y="99" text-anchor="middle" class="sub">&gt; 80% cgroup</text>
+  <path d="M 170 46 L 206 46 L 206 76 L 242 76" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+  <path d="M 170 126 L 206 126 L 206 96 L 242 96" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arr-dark)"/>
+  <path d="M 404 86 L 486 86" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+  <text x="445" y="78" text-anchor="middle" class="lbl">pwritev</text>
+  <path d="M 716 86 L 650 86" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arr-dark)"/>
+  <text x="683" y="78" text-anchor="middle" class="lbl">fadvise</text>
+</svg>

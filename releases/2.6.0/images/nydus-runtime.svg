@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="314" viewBox="0 0 880 314" role="img" aria-label="Nydus">
+  <title>Nydus</title>
+  <defs>
+    <linearGradient id="g-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4effd"/>
+      <stop offset="55%" stop-color="#bdd4f2"/>
+      <stop offset="100%" stop-color="#87ade0"/>
+    </linearGradient>
+    <linearGradient id="g-teal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2f2e1"/>
+      <stop offset="55%" stop-color="#b9ddb8"/>
+      <stop offset="100%" stop-color="#88c286"/>
+    </linearGradient>
+    <linearGradient id="g-gray" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7f8fa"/>
+      <stop offset="55%" stop-color="#e3e7ed"/>
+      <stop offset="100%" stop-color="#c5cdd8"/>
+    </linearGradient>
+    <filter id="box-shadow" x="-6%" y="-6%" width="114%" height="118%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="1.6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 L 2.5 5 Z" fill="#1a1a1a"/>
+    </marker>
+    <marker id="arr-muted-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 L 2.5 5 Z" fill="#b85450"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .zone { font-size: 13px; font-weight: 700; fill: #1e293b; }
+    .name { font-size: 13.5px; font-weight: 600; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #263241; }
+    .lbl { font-size: 11.5px; font-weight: 500; fill: #1a1a1a; }
+    .lbl-red { font-size: 11.5px; font-weight: 700; fill: #b85450; }
+    .tbl { font-size: 11px; font-weight: 600; fill: #0f172a; }
+  </style>
+  <rect width="880" height="314" fill="#ffffff"/>
+  <rect x="30" y="20" width="236" height="48" fill="url(#g-gray)" stroke="#526071" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="31.5" y1="21.5" x2="264.5" y2="21.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="31.5" y1="66.5" x2="264.5" y2="66.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="148" y="41" text-anchor="middle" class="name">FUSE</text>
+  <text x="148" y="57" text-anchor="middle" class="sub">Userspace mount</text>
+  <rect x="322" y="20" width="236" height="48" fill="url(#g-gray)" stroke="#526071" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="323.5" y1="21.5" x2="556.5" y2="21.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="323.5" y1="66.5" x2="556.5" y2="66.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="440" y="41" text-anchor="middle" class="name">Kernel EROFS</text>
+  <text x="440" y="57" text-anchor="middle" class="sub">NBD, ublk, fileio, fanotify</text>
+  <rect x="614" y="20" width="236" height="48" fill="url(#g-gray)" stroke="#526071" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="615.5" y1="21.5" x2="848.5" y2="21.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="615.5" y1="66.5" x2="848.5" y2="66.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="732" y="41" text-anchor="middle" class="name">UFFD</text>
+  <text x="732" y="57" text-anchor="middle" class="sub">MicroVM virtio-pmem</text>
+  <rect x="30" y="108" width="820" height="96" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.35" stroke-dasharray="5 4"/>
+  <text x="42" y="128" text-anchor="start" class="zone">Nydus</text>
+  <rect x="52" y="140" width="214" height="48" fill="url(#g-blue)" stroke="#2b4a78" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="53.5" y1="141.5" x2="264.5" y2="141.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="53.5" y1="186.5" x2="264.5" y2="186.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="159" y="161" text-anchor="middle" class="name">EROFS Metadata</text>
+  <text x="159" y="177" text-anchor="middle" class="sub">RAFS v7 bootstrap</text>
+  <rect x="333" y="140" width="214" height="48" fill="url(#g-blue)" stroke="#2b4a78" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="334.5" y1="141.5" x2="545.5" y2="141.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="334.5" y1="186.5" x2="545.5" y2="186.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="440" y="168.5" text-anchor="middle" class="name">Chunk Group Decoder</text>
+  <rect x="614" y="140" width="214" height="48" fill="url(#g-blue)" stroke="#2b4a78" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="615.5" y1="141.5" x2="826.5" y2="141.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="615.5" y1="186.5" x2="826.5" y2="186.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="721" y="168.5" text-anchor="middle" class="name">Local Blob Cache</text>
+  <path d="M 266 164 L 333 164" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+  <path d="M 547 164 L 614 164" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+  <rect x="156" y="246" width="224" height="50" fill="url(#g-teal)" stroke="#2f6138" stroke-width="1.4" filter="url(#box-shadow)"/>
+  <line x1="157.5" y1="247.5" x2="378.5" y2="247.5" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+  <line x1="157.5" y1="294.5" x2="378.5" y2="294.5" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="268" y="275.5" text-anchor="middle" class="name">Local Blob Store</text>
+  <rect x="500" y="246" width="224" height="50" fill="#ffffff" stroke="#526071" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="612" y="275.5" text-anchor="middle" class="name">Registry</text>
+  <path d="M 148 68 L 148 108" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+  <path d="M 440 68 L 440 108" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+  <path d="M 732 68 L 732 108" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+  <path d="M 268 204 L 268 246" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-dark)"/>
+  <text x="312" y="229" text-anchor="middle" class="lbl">Local read</text>
+  <path d="M 612 204 L 612 246" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arr-dark)"/>
+  <text x="658" y="229" text-anchor="middle" class="lbl">Range GET</text>
+</svg>
